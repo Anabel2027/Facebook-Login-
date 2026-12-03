@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security Awareness Demo</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  text-align: center;
+  padding: 35px 15px;
+}
+.card {
+  background: white;
+  max-width: 420px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px #0002;
+}
+h1 { color: #1877f2; }
+.notice {
+  background: #fff3cd;
+  padding: 15px;
+  border-radius: 6px;
+  line-height: 1.5;
+}
+button {
+  background: #1877f2;
+  color: white;
+  border: 0;
+  padding: 13px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#lesson { display: none; }
+</style>
+</head>
+<body>
+<div class="card">
+<h1>Security Awareness</h1>
+<div class="notice">
+<strong>TRAINING DEMO</strong>
+<p>This is a fictional exercise, not an official Facebook page.</p>
+<p>Never enter your real password into an unfamiliar website.</p>
+</div>
+
+<h2>Learn to recognize phishing</h2>
+<p>Check website addresses before signing in.</p>
+<p>Never share passwords through suspicious links.</p>
+
+<button onclick="document.getElementById('lesson').style.display='block'">
+Start Security Lesson
+</button>
+
+<div id="lesson">
+<h3>Security lesson complete!</h3>
+<p>Always verify a website before entering personal information.</p>
+</div>
+</div>
+</body>
+</html>
